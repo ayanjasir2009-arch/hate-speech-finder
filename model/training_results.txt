@@ -1,0 +1,16 @@
+Dataset rows used: 24783
+Training rows: 19826
+Testing rows: 4957
+Test accuracy: 0.876 (87.6%)
+
+Classification report:
+                    precision    recall  f1-score   support
+
+       Hate speech       0.40      0.57      0.47       286
+Offensive language       0.96      0.89      0.92      3838
+           Neutral       0.77      0.92      0.84       833
+
+          accuracy                           0.88      4957
+         macro avg       0.71      0.80      0.74      4957
+      weighted avg       0.90      0.88      0.88      4957
+
